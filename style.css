@@ -1,0 +1,17 @@
+body {
+  background-color: #33c152; /* Verde */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #333;
+  paddingc: 20px;
+}
+
+h1 {
+color: #8ccb72; /* Verde claro */
+}
+
+img {
+  border: 5px solid #10651e;
+  border-radius: 15px;
+  margin-top: 25px;
+}
